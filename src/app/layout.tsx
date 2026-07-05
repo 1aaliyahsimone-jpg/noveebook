@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { SessionProvider } from "next-auth/react";
 
 export const metadata: Metadata = {
-  title: "NoveeBook - AI-Powered Publishing Studio",
+  title: "NoveeBook - KDP Book Creation Studio",
   description:
     "Create professional Amazon KDP books in dramatically less time. From idea to publish-ready book in one workspace.",
 };
@@ -15,7 +16,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="antialiased">
       <body className="min-h-screen bg-white text-[#1a1d23]">
-        {children}
+        <SessionProvider>{children}</SessionProvider>
       </body>
     </html>
   );

@@ -46,9 +46,9 @@ function StaggerItem({ children, index = 0 }: { children: React.ReactNode; index
    ============================================================ */
 
 const features = [
-  { icon: PenTool, title: 'Story Generator', description: 'AI-powered story outlines and chapter breakdowns. Go from blank page to structured draft in minutes.' },
-  { icon: User, title: 'Character Creator', description: 'Build rich character profiles with backstories, traits, and visual references. Keep your cast consistent.' },
-  { icon: ImageIcon, title: 'Cover Builder', description: 'Design professional KDP covers with AI-generated art, smart templates, and precise trim calculations.' },
+  { icon: PenTool, title: 'Story Editor', description: 'Professional story outlines and chapter breakdowns. Go from blank page to structured draft in minutes.' },
+  { icon: User, title: 'Character Designer', description: 'Build rich character profiles with backstories, traits, and visual references. Keep your cast consistent.' },
+  { icon: ImageIcon, title: 'Cover Builder', description: 'Design professional KDP covers with smart templates and precise trim calculations.' },
   { icon: BookOpen, title: 'Interior Pages', description: 'Format your book interior with elegant typography, illustrated spreads, and page-by-page preview.' },
   { icon: FileText, title: 'PDF Export', description: 'One-click KDP-ready PDF export. Print-Ready PDF with proper bleeds, margins, and color profiles.' },
   { icon: BarChart3, title: 'KDP Metadata', description: 'Smart keyword research, category suggestions, and listing optimization to help readers find your book.' },
@@ -59,13 +59,13 @@ const plans = [
   {
     name: 'Free', price: '$0', period: 'forever',
     description: 'Perfect for exploring NoveeBook and starting your first project.',
-    features: ['1 active project', '5 AI story generations', '3 character profiles', 'Basic covers', 'Standard export quality'],
+    features: ['1 active project', '5 story drafts', '3 character profiles', 'Basic covers', 'Standard export quality'],
     cta: 'Get Started Free', variant: 'outline' as const,
   },
   {
     name: 'Pro', price: '$19', period: '/month',
     description: 'Unlock unlimited publishing power for serious authors and creators.',
-    features: ['Unlimited projects', 'Unlimited AI generations', 'Unlimited characters', 'Premium cover AI', 'Print-Ready PDF export', 'KDP metadata tools', 'Series planning', 'Priority support'],
+    features: ['Unlimited projects', 'Unlimited story drafts', 'Unlimited characters', 'Premium cover templates', 'Print-Ready PDF export', 'KDP metadata tools', 'Series planning', 'Priority support'],
     cta: 'Start Pro Trial', variant: 'primary' as const, popular: true,
   },
 ]
@@ -155,7 +155,7 @@ function HeroSection() {
       <motion.div style={{ y, opacity }} className="relative z-10 max-w-6xl mx-auto px-6 w-full">
         <div className="max-w-3xl mx-auto text-center">
           <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.1 }}>
-            <Badge variant="brand" size="lg" dot className="mb-6">AI-Powered Publishing Studio</Badge>
+            <Badge variant="brand" size="lg" dot className="mb-6">KDP Book Creation Studio</Badge>
           </motion.div>
 
           <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.2 }}
@@ -170,7 +170,7 @@ function HeroSection() {
 
           <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.35 }}
             className="mt-6 text-lg sm:text-xl text-ink-500 dark:text-ink-400 max-w-xl mx-auto leading-relaxed">
-            NoveeBook gives independent authors everything they need — story AI, character tools, cover design, interior formatting, and KDP export — all beautifully integrated.
+            NoveeBook gives independent authors everything they need — story editor, character tools, cover design, interior formatting, and KDP export — all beautifully integrated.
           </motion.p>
 
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.5 }}
@@ -211,7 +211,7 @@ function HeroSection() {
                 <div className="h-4 bg-ink-100 dark:bg-ink-800 rounded-[4px] w-4/5" />
               </div>
               <div className="mt-6 flex items-center gap-4">
-                <div className="flex items-center gap-2 text-xs text-ink-400"><PenTool className="h-3.5 w-3.5" /> AI Assisted</div>
+                <div className="flex items-center gap-2 text-xs text-ink-400"><PenTool className="h-3.5 w-3.5" /> Smart Editor</div>
                 <div className="flex items-center gap-2 text-xs text-ink-400"><Check className="h-3.5 w-3.5" /> 1,240 words</div>
               </div>
             </div>
@@ -272,8 +272,8 @@ function FeaturesSection() {
    ============================================================ */
 
 const steps = [
-  { number: '01', title: 'Write with AI', description: 'Describe your idea and NoveeBook generates outlines, chapters, and character profiles. Refine and edit naturally.', color: 'bg-brand-500' },
-  { number: '02', title: 'Design & Format', description: 'Build your cover with AI art, format interiors with beautiful typography, and preview every page.', color: 'bg-brand-400' },
+  { number: '01', title: 'Write & Outline', description: 'Outline your chapters and develop characters with your workspace. Refine and edit naturally.', color: 'bg-brand-500' },
+  { number: '02', title: 'Design & Format', description: 'Build your cover, format interiors with beautiful typography, and preview every page.', color: 'bg-brand-400' },
   { number: '03', title: 'Export & Publish', description: 'Generate a KDP-ready Print-Ready PDF with correct bleeds, margins, and color profiles. Upload and publish.', color: 'bg-brand-600' },
 ]
 
