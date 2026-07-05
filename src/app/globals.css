@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+@theme {
+  /* Primary brand — #2f5d50 green palette */
+  --color-brand-50: #edf5f2;
+  --color-brand-100: #d1e5dd;
+  --color-brand-200: #a3cbbd;
+  --color-brand-300: #7bbfa8;
+  --color-brand-400: #4fa28a;
+  --color-brand-500: #2f5d50;
+  --color-brand-600: #2a5a4d;
+  --color-brand-700: #1f4a3e;
+  --color-brand-800: #153b30;
+  --color-brand-900: #0c2b22;
+  --color-brand-950: #071a14;
+
+  /* Neutral / ink palette */
+  --color-ink-50: #f7f7f8;
+  --color-ink-100: #eeeef0;
+  --color-ink-200: #d9d9de;
+  --color-ink-300: #b4b4bc;
+  --color-ink-400: #8b8b96;
+  --color-ink-500: #6b6b76;
+  --color-ink-600: #555560;
+  --color-ink-700: #454550;
+  --color-ink-800: #2f2f38;
+  --color-ink-900: #1a1a21;
+  --color-ink-950: #0d0d12;
+
+  /* Legacy noveeb alias (maps to brand) */
+  --color-noveeb-50: #edf5f2;
+  --color-noveeb-100: #d1e5dd;
+  --color-noveeb-200: #a3cbbd;
+  --color-noveeb-300: #7bbfa8;
+  --color-noveeb-400: #4fa28a;
+  --color-noveeb-500: #2f5d50;
+  --color-noveeb-600: #2a5a4d;
+  --color-noveeb-700: #1f4a3e;
+  --color-noveeb-800: #153b30;
+  --color-noveeb-900: #0c2b22;
+  --color-noveeb-950: #071a14;
+
+  --color-surface: #ffffff;
+  --color-surface-secondary: #f8f9fb;
+  --color-surface-tertiary: #f1f3f6;
+  --color-border: #e2e5ea;
+  --color-border-light: #f0f1f3;
+  --color-text-primary: #1a1d23;
+  --color-text-secondary: #6b7280;
+  --color-text-tertiary: #9ca3af;
+
+  --font-sans: "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-serif: "Georgia", "Times New Roman", serif;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-2xl: 24px;
+
+  --shadow-soft: 0 1px 3px 0 rgba(0, 0, 0, 0.04), 0 1px 2px -1px rgba(0, 0, 0, 0.06);
+  --shadow-card: 0 2px 8px 0 rgba(0, 0, 0, 0.06), 0 1px 3px 0 rgba(0, 0, 0, 0.04);
+  --shadow-elevated: 0 10px 25px -5px rgba(0, 0, 0, 0.08), 0 4px 10px -6px rgba(0, 0, 0, 0.04);
+  --shadow-modal: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    color: var(--color-text-primary);
+    background-color: var(--color-surface);
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer components {
+  .glass {
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    background-color: rgba(255, 255, 255, 0.8);
+  }
+
+  .gradient-brand {
+    background: linear-gradient(135deg, #2f5d50 0%, #4fa28a 100%);
+  }
+
+  .gradient-text {
+    background: linear-gradient(135deg, #2f5d50 0%, #4fa28a 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
+
+@layer utilities {
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-out;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.4s ease-out;
+  }
+
+  .animate-scale-in {
+    animation: scaleIn 0.3s ease-out;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
